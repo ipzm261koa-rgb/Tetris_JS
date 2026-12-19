@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris — JS Design Patterns</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="board-wrapper">
+      <canvas id="gameCanvas" width="300" height="600"></canvas>
+    </div>
+
+    <div class="right-column">
+      <div class="sidebar">
+        <h1 class="title">TETRIS</h1>
+
+        <div class="stat">
+          <span class="label">SCORE</span>
+          <span id="score" class="value score-value">0</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">LEVEL</span>
+          <span id="level" class="value level-value">1</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">LINES</span>
+          <span id="lines" class="value lines-value">0</span>
+        </div>
+
+        <div class="next-section">
+          <span class="label">NEXT</span>
+          <div class="next-box">
+            <canvas id="nextCanvas" width="120" height="80"></canvas>
+          </div>
+        </div>
+
+        <button id="startBtn">Start</button>
+      </div>
+
+      <div class="controls">
+        <div>← → Move</div>
+        <div>↑ Rotate</div>
+        <div>↓ Soft Drop</div>
+        <div>Space Hard Drop</div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
