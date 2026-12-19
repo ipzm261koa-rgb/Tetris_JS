@@ -1,5 +1,27 @@
-# Tetris_JS
-This is the tetris game on JS to study and make sense of the basic programing patters
+# Tetris — JavaScript Design Patterns
+
+Модульна гра **Tetris**, реалізована на чистому JavaScript (ES Modules) із застосуванням 5 породжувальних патернів проєктування GoF.
+
+## Використані патерни проєктування
+
+1. **Singleton (`src/patterns/GameState.js`)** — гарантує існування єдиного екземпляра стану гри (рахунок, рівень, кількість ліній, пауза, статус Game Over).
+2. **Prototype (`src/patterns/TetrominoPrototype.js`)** — дозволяє клонувати об'єкти фігур для безпечної перевірки поворотів і побудови «тіні» падіння (`Ghost Piece`).
+3. **Factory Method (`src/patterns/TetrominoFactory.js`)** — інкапсулює створення конкретних або випадкових фігур (`I, O, T, S, Z, J, L`).
+4. **Abstract Factory (`src/patterns/ThemeFactory.js`)** — забезпечує миттєве перемикання візуальних тем (`Dark Neon`, `Retro Arcade`) із узгодженими кольорами фону, сітки, блоків та тіні.
+5. **Builder (`src/patterns/TetrisGameBuilder.js`)** — дозволяє покроково конфігурувати параметри гри перед запуском (розмір поля, розмір блоків, стартовий рівень, тінь фігури, тема).
+
+## Запуск проєкту
+
+Оскільки використовуються ES-модулі, відкривайте `index.html` через локальний сервер:
+- **VS Code:** розширення **Live Server** (`Open with Live Server`)
+- **Термінал:** `python3 -m http.server 8000` → `http://localhost:8000`
+
+## Керування
+- `←` / `→` — рух ліворуч / праворуч
+- `↑` — поворот фігури
+- `↓` — прискорене падіння (Soft Drop)
+- `Space` — миттєве падіння (Hard Drop)
+- `P` — пауза
 
 Виконала Курач О.А.
 
